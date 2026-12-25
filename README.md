@@ -1,2 +1,2 @@
 # GIS_1
-My first work in github
+I have rescently started my first work in GitHub
